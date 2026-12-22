@@ -20,7 +20,7 @@ main{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:25px}article
 <nav><h2 id=title></h2><div class=tools><label><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg><input type=search id=q placeholder="Аты бойынша іздеу" aria-label="Аты бойынша іздеу"></label></div></nav>
 <main id=list></main><footer id=foot></footer></div>
 <script>
-const $=x=>document.getElementById(x), data='X1TuLKiv8S3PVrsla2ywpvtAThptpbp1n4cCLyB-PL3QLltFJkYstN_8M_B6ZqAPrlVLUTD9M884NbyJB2q4TklR_6kxllkIfnK0PBC3G5TksB9zGtQUP7cwNUtgCLg9X1VH0a9yTtZrijJ_F9ATSvNepyhqSZEXeCopsQbGgFXBuRGz5uhrBidUo7lOW3d3qMlsJTTGRFad6jYK_I2AUUrPdpA__yQOoEIrQ5gMEATJDVNpQgUY_tyvkMATJlZzYrA1EwDyTI6KfApHy7GpAqMgWTruQXzfhzoRlsq9R4M6Y6PgXaFnuPKUcezypa0yGgw0JcsLv1MLbgvgxlNu7r4EfVfp7g5EfufKf0VzQtD6HMof_oaR1MOw5036eugh2q1KS5UN_NsOydAPRyVeCeBEc1EQF_EsHgUwjkneR4V1OdqCBxg7hDKlCQCr1PJTHB49-ROORi5nqOzdQgBIXtO4ePbrmtSrXHaNk4nnJd4Q3GxRS_XVa3tBwhcFvHaekjwlVY06hfyGfgd3oubYnbx3GXIFUfXn_gjf49ymknJX5HUTDLMIY_u7bFZczxykWrq6iDEnyBniByppNG-pc6aDosUUGw3ZBkUxmm4A-GyfhFc2D1NvuFVM8124mb4D8GZphnvJ-S-nIiu0ljufggFsQRI88GodTQI1Jx_N-K3SzNApg8x2rrPSB9prfhFydgP8mjFLPg44LbSfDEDTJmAfOfE_r7sK9ij-Uk2UlEbfPoCHzsr10oYZOwZNKstxypcYZ8UXYO6lCCaQ5l3myFMfuN6Rqm1x5ztNLhqEDoZbBVQ9s6Q_TFkpo77TSFt3_rCrBnrQsDXhF3a-WQX7pO-j6RW37Ad7Scf8I13EYMQSIIFrlxde38NdPFeGl7CIN32AjilpcSB8Jf1G3tSqA029YGfkfmPwiDaZ8BzSXQQy03u-b3RkVD2ubDBVaLLYUzmSLOafTIhfd6GofX-W_MsAlf-yoycKS8I7ggawUjU_URi_XYGJZUsawU0HLfVduDKv4DjlSx8cTDLWo-q9BgYTGJVE-kGWWc4PIwRd3OQ6BW1H2YF7A0KcnLDuR20RoImqWcv8o34tdiLKvnNFT1zDchY4aCIRDH6OArBQqnYBcRrdLUQsQkyqPHi5jAoJAJoH5TJYH5Z6xuFRtJxVi7l6gZM2EvSeTGb-kju5xmmubsk470fVCnSNP2J7Cvt7efDoVIaTHSgRhNz5bLhyS1QId80Z5TXAbg11S8Szf7oFXMGKgAbOy8yobe1PAbIv3wrhDeJrJVzi0OsxaeK7GC7chgBu7Xbh2TJxQADhoxxnAwASKdMlpay2a8aN3UufJr3AVXx58bo831KDLo9aJGW4RIwZlQlY14b74ngIpahWnzx03aKlZW33z2qyNNXqnlEoEj2GSOn_ImattzO347ClsPX7E_couH6Any1a8ocKf4H2C-Tn-9BiFdah8J1rREYHYW71PrYqKwLaMzDaqUb0RhdYjwUZfoXA6n9AGoxjJIheozqlD8BHXmuFBWObO3Ka20fFJCYSsRNImSaC2sDzgYVnif0ehe_zv-BLcODvixEXpv9IiwkGBODkq7244tY07MxdL_Ht1KPo2ol4Q8GkRdXU8k9GRFFEy3JdKXXNLtr3UyrczOrucjnKxuKbFWVUox1k_WDE9LKVYYjka1-ku9dEAS8psVdrW2AELZgizyvDU0PjPJTn6dwgUz9KytzXccftRbmO3aySoOWiZpr_MmPEmJt1afIUvgjv-UUgLMeifNsgchI4NHf9oSmgJ1iR0n8a4wfP42NIS1uMQt-mUxeeqkOD38rJrmbUbtBPoYXSwdVSQqw9iR-iXe32M4B3mfARpL1yMXqiiPsfMyAXJ9QGfPUduHYyNFpNdhZXh4SQsYnTQ4gulezKEZFPhlVagJEkC4tG8MKjAxjmDmYLbbDhIYdlpivuXj-S678Ca51c7MYakNuy0HnYtMD-SScq_reB8a6lN0mdFDsfbl2ky7Nv0E2OzLznPoP-ie5vEmfFQE_1v2Uu1fSllH6a3DjTyST0JLnVer9JUUUcTGzAqOKoHSWvbpL0Cn2oYUO5A6nLWWOjjY0OHLmSFqS2Ipk5wgSyRhc4qFA8uOrAOkvyUSeKK1BjcJhy7PAszPmUraWkeW-6yuiUmolIP-jXemFsH30bHAGSl9qrEvqL-GSCDUfpGmJLHA9iFf7g0Puv_lHOluxwogpOwj98UmSCx2mllFHxF0U7sWSP6_c96xYB-CguCqvaEsJHQVhiFWQjtiSTMmIVAeN_5e_psR9YZvPOBW2bgH6i6WC4BNks9kRE8rozShwXmqmqAzdHgoxcmEg5gvQnEtQE', embedded='';
+const $=x=>document.getElementById(x);
 let people=[],day='';const fold=s=>s.toLowerCase().replace(/[әғқңөұүіһ]/g,x=>'агкноууих'.replace(' ','')['әғқңөұүіһ'.indexOf(x)]);
 function today(){return new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Almaty'}).format(new Date())}
 
@@ -37,7 +37,7 @@ function draw(){
 day=today();let [year,m,d]=day.split('-').map(Number);y=year;now=m*100+d;
 $('today').textContent=date({m,d})+', '+y;
 $('content').hidden=!people.length;
-if(!people.length){$('hero').textContent='Топқа жіберілген толық сілтемені ашыңыз.';$('list').replaceChildren();$('soon').replaceChildren();return}
+
 for(let p of people){p.year=y+(p.t<now);p.age=p.year-p.y;p.gap=(Date.UTC(p.year,p.m-1,p.d)-Date.UTC(y,m-1,d))/86400000;p.when=p.gap===0?'Бүгін':p.gap===1?'Ертең':p.gap+' күннен кейін'}
 let [a,...rest]=[...people].sort((a,b)=>a.gap-b.gap);
 $('hero').innerHTML='<strong class=flex>'+icon('gift')+(a.gap?'Келесі туған күн · '+a.when:'Бүгін туған күн!')+'</strong><h1 class="'+(a.n.length>11?'long':'')+'">'+a.n+'</h1><div class=date>'+date(a)+' &nbsp;·&nbsp; '+a.age+' жас</div>';
@@ -46,8 +46,7 @@ $('title').textContent='Туған күндер · '+y;
 $('foot').textContent='Әр курстастың '+y+' жылы толатын жасы көрсетілген.';render()
 }
 $('q').oninput=render;
-async function start(){try{const decode=s=>Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0)),buf=decode(data),key=await crypto.subtle.importKey('raw',decode(embedded||location.hash.slice(1)),'AES-GCM',false,['decrypt']);
-people=JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:buf.slice(0,12)},key,buf.slice(12)))).map(([n,d,m,y])=>({n,d,m,y,t:m*100+d})).sort((a,b)=>a.t-b.t)}catch{people=[]}draw()}
-start();onhashchange=start;setInterval(()=>{if(day!==today())draw()},30000)
+const birthdays=[["Дамира", 5, 1, 62], ["Шарип", 17, 1, 64], ["Жанат", 19, 2, 63], ["Айтбек", 11, 2, 62], ["Мұрат", 4, 3, 66], ["Фарида", 15, 3, 65], ["Ұлжалғас", 1, 3, 65], ["Мажит", 27, 5, 62], ["Марат", 28, 4, 62], ["Лязат", 23, 4, 62], ["Налибай", 7, 6, 64], ["Гүлфайруз", 19, 6, 62], ["Жумахан", 28, 6, 63], ["Махулбек", 14, 7, 62], ["Қарлығаш", 28, 7, 65], ["Сарсен", 3, 8, 62], ["Алтыншаш", 29, 8, 62], ["Қайрат", 30, 9, 62], ["Камап", 14, 10, 63], ["Гүлмира", 18, 10, 63], ["Сәуле", 5, 12, 62], ["Жанна", 22, 12, 64], ["Күләйхан", 24, 12, 65], ["Бақытжан", 21, 12, 63], ["Тұрсынкүл", 30, 7, 64], ["Бауыржан", 8, 10, 67], ["Нарайым", 18, 11, 62], ["Гәухар", 27, 10, 63], ["Зухра", 20, 10, 63], ["Гульнар", 1, 7, 62]];
+people=birthdays.map(([n,d,m,age])=>({n,d,m,y:2026-age,t:m*100+d})).sort((a,b)=>a.t-b.t);
+draw();setInterval(()=>{if(day!==today())draw()},30000)
 </script></html>
-
